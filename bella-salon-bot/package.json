@@ -1,0 +1,9 @@
+{
+  "name": "bella-salon-line-bot",
+  "version": "1.0.0",
+  "description": "Bella Salon 公式LINE Bot",
+  "type": "module",
+  "scripts": {
+    "start": "node api/webhook.js"
+  }
+}
